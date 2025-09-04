@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人名片 - 专业展示</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- 头部区域 -->
+        <header class="header">
+            <div class="profile-section">
+                <div class="profile-image">
+                    <img src="./images/avatar.jpg" alt="个人头像" id="profileImg">
+                </div>
+                <div class="profile-info">
+                    <h1 class="name">苏轲</h1>
+                    <p class="title">售前工程师</p>
+                    <p class="company">中国联通西安市分公司</p>
+                </div>
+            </div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>sukeforever@163.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>18602949687</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>江苏徐州</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- 主要内容区域 -->
+        <main class="main-content">
+            <!-- 关于我 -->
+            <section class="section about-section">
+                <h2><i class="fas fa-user"></i> 关于我</h2>
+                <p>我是一名充满激情的售前工程师，拥有5年的售前经验。我热爱学习新技术，并且具有良好的团队协作能力。</p>
+            </section>
+
+            <!-- 技能展示 -->
+            <section class="section skills-section">
+                <h2><i class="fas fa-code"></i> 技能专长</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>前端技术</h3>
+                        <div class="skill-items">
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Vue.js</span>
+                            <span class="skill-tag">TypeScript</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>后端技术</h3>
+                        <div class="skill-items">
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Express</span>
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">MySQL</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>开发工具</h3>
+                        <div class="skill-items">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">Webpack</span>
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">Figma</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 工作经验 -->
+            <section class="section experience-section">
+                <h2><i class="fas fa-briefcase"></i> 工作经验</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2019 - 至今</div>
+                        <div class="timeline-content">
+                            <h3>售前工程师</h3>
+                            <p class="company-name">中国联通西安市分公司</p>
+                            <ul>
+                                <li>了解政企客户具体业务需求，制定解决方案</li>
+                                <li>参与公司内部项目评审，评估项目风险</li>
+                                <li>协调第三方厂家进行标书制作</li>
+                                <li>赋能一线人员相关创新产品</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 项目展示 -->
+            <section class="section projects-section">
+                <h2><i class="fas fa-project-diagram"></i> 项目展示</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/300x200/3B82F6/FFFFFF?text=项目1" alt="项目截图">
+                        </div>
+                        <div class="project-info">
+                            <h3>企业管理系统</h3>
+                            <p>基于React和Node.js的现代化企业管理系统，包含用户管理、权限控制、数据统计等功能。</p>
+                            <div class="project-tech">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/300x200/10B981/FFFFFF?text=项目2" alt="项目截图">
+                        </div>
+                        <div class="project-info">
+                            <h3>电商平台</h3>
+                            <p>响应式电商网站，支持商品展示、购物车、订单管理、支付集成等完整功能。</p>
+                            <div class="project-tech">
+                                <span>Vue.js</span>
+                                <span>Express</span>
+                                <span>MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 教育背景 -->
+            <section class="section education-section">
+                <h2><i class="fas fa-graduation-cap"></i> 教育背景</h2>
+                <div class="education-item">
+                    <h3>计算机科学与技术</h3>
+                    <p class="school">西安邮电大学</p>
+                    <p class="degree">工学硕士学位 | 2016-2019</p>
+                </div>
+            </section>
+        </main>
+
+        <!-- 底部区域 -->
+        <footer class="footer">
+            <div class="social-links">
+                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-weixin"></i></a>
+            </div>
+            <p class="copyright">© 2025 苏轲. 保留所有权利.</p>
+        </footer>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
